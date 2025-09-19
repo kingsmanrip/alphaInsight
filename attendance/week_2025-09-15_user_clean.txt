@@ -1,0 +1,767 @@
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+705 MS-341
+Houlka MS 38850
+United States
+date:
+Sep 15, 2025 at 9:10 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+235-279 MS-32
+Bruce MS 38915
+United States
+date:
+Sep 15, 2025 at 6:43 PM
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+143-151 W Calhoun St
+Bruce MS 38915
+United States
+date:
+Sep 16, 2025 at 7:52 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+101-199 CR-156
+Houlka MS 38850
+United States
+date:
+Sep 16, 2025 at 6:20 PM
+ClockIn-
+employee:
+CALEB BRYANT CREW-
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+23 CR-156
+Houlka MS 38850
+United States
+date:
+Sep 17, 2025 at 8:00 AM
+ClockIn-
+employee:
+Caleb Bryant
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+236 E Calhoun St
+Bruce MS 38915
+United States
+date:
+Sep 18, 2025 at 7:37 AM
+ClockOut-
+employee:
+Caleb Bryant
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+160-188 CR-161
+Houlka MS 38850
+United States
+date:
+Sep 18, 2025 at 5:26 PM
+
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+1858 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+United States
+date:
+Sep 15, 2025 at 7:29 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+2010 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+United States
+date:
+Sep 15, 2025 at 4:45 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+739 Edgewood Dr
+Hattiesburg MS 39401
+United States
+date:
+Sep 16, 2025 at 8:46 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+Petal
+Petal MS
+United States
+date:
+Sep 16, 2025 at 4:43 PM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 17, 2025 at 6:10 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+928 Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 18, 2025 at 8:01 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+558 Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 18, 2025 at 4:26 PM
+
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+1859 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 15, 2025, 7:44 a.m.
+ClockOut-
+employee:
+Seth James
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2603 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 15, 2025, 4:51 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+1859 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 16, 2025, 7:43 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2607 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 16, 2025, 5:11 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 17, 2025, 8:15 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2649-2699 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 17, 2025, 3:50 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+31 V S Shelton Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 18, 2025, 8:01 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+8 Scenic Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 18, 2025, 4:49 p.m.
+
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1101 N Main St
+Calhoun City MS 38916
+Estados Unidos
+date:
+sept 15, 2025, 9:25 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1320 County Road 413
+Houlka MS 38850
+Estados Unidos
+date:
+sept 15, 2025, 5:42 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+County Road 420
+Houlka MS 38850
+Estados Unidos
+date:
+sept 16, 2025, 7:17 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1612 McClure Cove
+Tupelo MS 38804
+Estados Unidos
+date:
+sept 16, 2025, 6:19 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+201 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 17, 2025, 7:21 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+1373 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 17, 2025, 6:08 p.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1313 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 17, 2025, 6:08 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+938 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 18, 2025, 7:13 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+Houlka
+Houlka MS
+Estados Unidos
+date:
+sept 18, 2025, 5:32 p.m.
+
+ClockIn-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+Petal
+Petal MS
+United States
+date:
+Sep 15, 2025 at 8:07 AM
+ClockOut-
+employee:
+Seth Pope
+location:
+106 Travis Rd
+Hattiesburg MS 39401
+United States
+date:
+Sep 15, 2025 at 1:12 PM
+ClockOut-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+1591 US-11
+Petal MS 39465
+United States
+date:
+Sep 15, 2025 at 6:22 PM
+ClockIn-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+2701 Glendale Ave
+Hattiesburg MS 39401
+United States
+date:
+Sep 16, 2025 at 7:45 AM
+ClockOut-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+1591 US-11
+Petal MS 39465
+United States
+date:
+Sep 16, 2025 at 5:33 PM
+ClockIn-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+3001-3199 MS-306
+Coldwater MS 38618
+United States
+date:
+Sep 17, 2025 at 12:10 PM
+ClockOut-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+Coldwater
+Coldwater MS
+United States
+date:
+Sep 17, 2025 at 6:47 PM
+ClockIn-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 18, 2025 at 6:51 AM
+ClockOut-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+I-55 N
+Coldwater MS 38618
+United States
+date:
+Sep 18, 2025 at 6:27 PM
+
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+8052-8158 Carretera 45 N
+Meridian MS 39305
+Estados Unidos
+date:
+sept 15, 2025, 7:08 a.m.
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1612 McClure Cove
+Tupelo MS 38804
+Estados Unidos
+date:
+sept 15, 2025, 6:33 p.m.
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1644 County Road 413
+Houlka MS 38850
+Estados Unidos
+date:
+sept 16, 2025, 7:05 a.m.
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1283 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 16, 2025, 5:19 p.m.
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+Natchez Trace Pkwy
+Shannon MS 38868
+Estados Unidos
+date:
+sept 17, 2025, 7:01 a.m.
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+305 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 17, 2025, 5:53 p.m.
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+County Road 124
+Houlka MS 38850
+Estados Unidos
+date:
+sept 18, 2025, 7:01 a.m.
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1612 McClure Cove
+Tupelo MS 38804
+Estados Unidos
+date:
+sept 18, 2025, 6:45 p.m.
+
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1402-1464 Carretera 49 N
+Magee MS 39111
+Estados Unidos
+date:
+sept 15, 2025, 8:39 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+602 Sixth Ave SE
+Magee MS 39111
+Estados Unidos
+date:
+sept 15, 2025, 4:32 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+Simpson Hwy 149
+Magee MS 39111
+Estados Unidos
+date:
+sept 16, 2025, 8:54 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+845-899 Carretera 49 S
+Magee MS 39111
+Estados Unidos
+date:
+sept 16, 2025, 1:28 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+location:
+2018-2084 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 17, 2025, 9:07 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+location:
+2603 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 17, 2025, 3:52 p.m.
+ClockIn-
+employee:
+Myles Revette
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+Carretera 49 N
+Magee MS 39111
+Estados Unidos
+date:
+sept 18, 2025, 8:55 a.m.
+ClockOut-
+employee:
+Myles Revette
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1139-1157 Carretera 49 S
+Magee MS 39111
+Estados Unidos
+date:
+sept 18, 2025, 5:27 p.m.

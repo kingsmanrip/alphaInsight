@@ -1,0 +1,160 @@
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+408 Raleigh Dr NE
+Magee MS 39111
+Estados Unidos
+date:
+sept 8, 2025, 8:50 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1100–1146 Carretera 49 N
+Magee MS 39111
+Estados Unidos
+date:
+sept 8, 2025, 4:01 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+400–414 Fifth Ave NE
+Magee MS 39111
+Estados Unidos
+date:
+sept 9, 2025, 8:26 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+Carretera 49 S
+Magee MS 39111
+Estados Unidos
+date:
+sept 9, 2025, 6:34 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Johnnie Roberts
+location:
+1288–1352 Old Hwy 51 NE
+Brookhaven MS 39601
+Estados Unidos
+date:
+sept 10, 2025, 7:55 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Johnnie Roberts
+location:
+1591–1599 Monticello St NE
+Brookhaven MS 39601
+Estados Unidos
+date:
+sept 10, 2025, 5:28 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+615 First St SE
+Magee MS 39111
+Estados Unidos
+date:
+sept 11, 2025, 9:52 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1213 Carretera 49 S
+Magee MS 39111
+Estados Unidos
+date:
+sept 11, 2025, 3:51 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+741 Edgewood Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 12, 2025, 8:11 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1591 Carretera 11
+Petal MS 39465
+Estados Unidos
+date:
+sept 12, 2025, 5:51 p.m.
+ClockIn-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+1402–1464 Carretera 49 N
+Magee MS 39111
+Estados Unidos
+date:
+sept 15, 2025, 8:39 a.m.
+ClockOut-
+employee:
+Rodolfo Coronado
+Juan Camarena
+Johnnie Roberts
+Maurilio Galvez
+Tony R. Pereira Pineda
+Carlos Guevara
+location:
+602 Sixth Ave SE
+Magee MS 39111
+Estados Unidos
+date:
+sept 15, 2025, 4:32 p.m.

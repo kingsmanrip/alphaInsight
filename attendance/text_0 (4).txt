@@ -1,0 +1,169 @@
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+15 Silver Leaf Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 8, 2025, 8:30 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+180 Monroe Rd
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 8, 2025, 4:12 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+100–148 Travis Rd
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 9, 2025, 8:03 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 9, 2025, 4:39 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+1859 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 10, 2025, 8:09 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+14 Silver Leaf Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 10, 2025, 4:41 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+3111 Watson Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 11, 2025, 8:10 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+10 Silver Leaf Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 11, 2025, 4:58 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2800 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 12, 2025, 8:23 a.m.
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2101–2105 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 12, 2025, 4:51 p.m.
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+1859 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 15, 2025, 7:44 a.m.
+ClockOut-
+employee:
+Seth James
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+2603 Glendale Ave
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 15, 2025, 4:51 p.m.

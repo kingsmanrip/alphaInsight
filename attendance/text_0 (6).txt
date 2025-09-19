@@ -1,0 +1,130 @@
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+101–199 CR-156
+Houlka MS 38850
+United States
+date:
+Sep 8, 2025 at 9:29 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+648 MS-32
+Bruce MS 38850
+United States
+date:
+Sep 8, 2025 at 5:47 PM
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+815–833 MS-32
+Houlka MS 38850
+United States
+date:
+Sep 9, 2025 at 7:26 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+MS-32
+Houlka MS 38850
+United States
+date:
+Sep 9, 2025 at 11:08 AM
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+1121–1177 CR-102
+Vardaman MS 38878
+United States
+date:
+Sep 11, 2025 at 10:14 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+950 MS-32
+Houlka MS 38850
+United States
+date:
+Sep 11, 2025 at 5:22 PM
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+MS-341
+Houlka MS 38850
+United States
+date:
+Sep 12, 2025 at 7:32 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+1276–1290 CR-102
+Vardaman MS 38878
+United States
+date:
+Sep 12, 2025 at 2:47 PM
+ClockIn-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+705 MS-341
+Houlka MS 38850
+United States
+date:
+Sep 15, 2025 at 9:10 AM
+ClockOut-
+employee:
+Caleb Bryant
+Myles Revette
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+235–279 MS-32
+Bruce MS 38915
+United States
+date:
+Sep 15, 2025 at 6:43 PM

@@ -1,0 +1,175 @@
+ClockIn-
+employee:
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Ramon Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+524 E Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 8, 2025 at 10:20 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+612 E Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 8, 2025 at 5:41 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+300 Gray St
+Butler AL 36904
+United States
+date:
+Sep 9, 2025 at 9:25 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+1 Independence Square
+Butler AL 36904
+United States
+date:
+Sep 9, 2025 at 5:09 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+334 E Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 10, 2025 at 8:13 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+114 N Academy St
+Butler AL 36904
+United States
+date:
+Sep 10, 2025 at 4:57 PM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+1006 W Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 11, 2025 at 4:03 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+148 W Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 12, 2025 at 8:48 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+36904
+Butler AL 36904
+United States
+date:
+Sep 12, 2025 at 5:19 PM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+René Rivas
+location:
+231 W Pushmataha St
+Butler AL 36904
+United States
+date:
+Sep 13, 2025 at 8:40 AM
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+1858 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+United States
+date:
+Sep 15, 2025 at 7:29 AM
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+2010 Evelyn Gandy Pkwy
+Hattiesburg MS 39401
+United States
+date:
+Sep 15, 2025 at 4:45 PM

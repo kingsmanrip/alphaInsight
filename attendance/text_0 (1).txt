@@ -1,0 +1,178 @@
+ClockIn-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+Enterprise
+Enterprise MS
+Estados Unidos
+date:
+sept 8, 2025, 7:15 a.m.
+ClockOut-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+828 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 8, 2025, 6:52 p.m.
+ClockIn-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+747 Robbs Rd
+Houlka MS 38850
+Estados Unidos
+date:
+sept 9, 2025, 7:40 a.m.
+ClockOut-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1133–1199 County Road 413
+Houlka MS 38850
+Estados Unidos
+date:
+sept 9, 2025, 6:17 p.m.
+ClockIn-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+Natchez Trace Pkwy
+Shannon MS 38868
+Estados Unidos
+date:
+sept 10, 2025, 7:09 a.m.
+ClockOut-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+County Road 124
+Houlka MS 38850
+Estados Unidos
+date:
+sept 10, 2025, 6:31 p.m.
+ClockIn-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1532 McCullough Blvd
+Tupelo MS 38804
+Estados Unidos
+date:
+sept 11, 2025, 6:45 a.m.
+ClockOut-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+305 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 11, 2025, 6:11 p.m.
+ClockIn-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+Natchez Trace Pkwy
+Shannon MS 38868
+Estados Unidos
+date:
+sept 12, 2025, 7:06 a.m.
+ClockOut-
+employee:
+Jaden Williamson
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+Carretera 45 S
+Scooba MS 39358
+Estados Unidos
+date:
+sept 12, 2025, 5:00 p.m.
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+8052–8158 Carretera 45 N
+Meridian MS 39305
+Estados Unidos
+date:
+sept 15, 2025, 7:08 a.m.
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1612 McClure Cove
+Tupelo MS 38804
+Estados Unidos
+date:
+sept 15, 2025, 6:33 p.m.

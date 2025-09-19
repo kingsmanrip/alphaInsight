@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <nav>
+        <h1>Dashboard</h1>
+        <div>
+            <a href="{{ url_for('manage_employees') }}">Manage Employees</a>
+            <a href="{{ url_for('logout') }}" style="margin-left: 20px;">Logout</a>
+        </div>
+    </nav>
+    <div class="main-content">
+        <div class="filter-bar">
+            <form method="get" action="{{ url_for('dashboard') }}">
+                <label for="week-select">Select Week:</label>
+                <select name="week" id="week-select" onchange="this.form.submit()">
+                    {% for week in weeks %}
+                        <option value="{{ week }}" {% if week == selected_week %}selected{% endif %}>{{ week }}</option>
+                    {% endfor %}
+                </select>
+            </form>
+            <a href="{{ url_for('export_pdf', week=selected_week) }}" class="button">Export to PDF</a>
+        </div>
+
+        <div class="payroll-sheet">
+            <h2>Payroll Sheet</h2>
+            <p class="week-range">From: {{ start_of_week.strftime('%B %d, %Y') }} To: {{ end_of_week.strftime('%B %d, %Y') }}</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee</th>
+                        {% for date in week_dates %}
+                            <th>{{ date.strftime('%A') }}<br><span class="date">{{ date.strftime('%m/%d') }}</span></th>
+                        {% endfor %}
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for employee in payroll_data %}
+                        <tr>
+                            <td>
+                                <span class="employee-name">{{ employee.name }}</span><br>
+                                <span class="pay-rate">Rate: ${{ employee.pay_rate }}</span>
+                            </td>
+                            {% for i in range(7) %}
+                                <td>{{ employee.days[i] if employee.days[i] > 0 else '' }}</td>
+                            {% endfor %}
+                            <td>{{ employee.total }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}

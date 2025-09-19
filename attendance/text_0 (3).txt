@@ -1,0 +1,147 @@
+ClockIn-
+employee:
+Oscar Hernandez
+Hector Hernandez
+location:
+104 N Main St
+Calhoun City MS 38916
+Estados Unidos
+date:
+sept 8, 2025, 9:51 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Hector Hernandez
+location:
+513 Griffin Ave
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 8, 2025, 6:52 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+481–623 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 9, 2025, 7:18 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+1352 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 9, 2025, 6:13 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+247–267 County Road 124
+Houlka MS 38850
+Estados Unidos
+date:
+sept 10, 2025, 7:29 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+1213 Carretera Estatal 32
+Houlka MS 38850
+Estados Unidos
+date:
+sept 10, 2025, 6:06 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+141 County Road 124
+Houlka MS 38850
+Estados Unidos
+date:
+sept 11, 2025, 7:23 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+625–683 Carretera Estatal 32
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 11, 2025, 5:58 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+193 County Road 124
+Houlka MS 38850
+Estados Unidos
+date:
+sept 12, 2025, 7:26 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+106 Public Square
+Bruce MS 38915
+Estados Unidos
+date:
+sept 12, 2025, 2:26 p.m.
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1101 N Main St
+Calhoun City MS 38916
+Estados Unidos
+date:
+sept 15, 2025, 9:25 a.m.
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+1320 County Road 413
+Houlka MS 38850
+Estados Unidos
+date:
+sept 15, 2025, 5:42 p.m.

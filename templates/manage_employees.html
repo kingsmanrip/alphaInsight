@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Manage Employees{% endblock %}
+
+{% block content %}
+    <nav>
+        <h1>Manage Employees</h1>
+        <div>
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('logout') }}" style="margin-left: 20px;">Logout</a>
+        </div>
+    </nav>
+    <div class="main-content">
+        <div class="employee-management">
+            <h2>Add New Employee</h2>
+            <form action="{{ url_for('add_employee') }}" method="post">
+                <input type="text" name="name" placeholder="Employee Name" required>
+                <button type="submit">Add Employee</button>
+            </form>
+            
+            <h2>Employee List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for employee in employees %}
+                        <tr>
+                            <td>{{ employee.name }} {% if employee.is_manager %}(Manager){% endif %}</td>
+                            <td>
+                                {% if employee.is_clocked_in %}
+                                    <span class="status clocked-in">Clocked In</span>
+                                {% else %}
+                                    <span class="status clocked-out">Clocked Out</span>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if employee.is_clocked_in %}
+                                    <a href="{{ url_for('clock_out', employee_id=employee.id) }}" class="button">Clock Out</a>
+                                {% else %}
+                                    <a href="{{ url_for('clock_in', employee_id=employee.id) }}" class="button">Clock In</a>
+                                {% endif %}
+                                <a href="{{ url_for('toggle_manager', employee_id=employee.id) }}" class="button">Toggle Manager</a>
+                                <a href="{{ url_for('remove_employee', employee_id=employee.id) }}" class="button remove">Remove</a>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}
