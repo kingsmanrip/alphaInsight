@@ -1,0 +1,206 @@
+ClockIn-
+employee:
+Caleb Bryant
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+9 W Calhoun St
+Bruce MS 38915
+United States
+date:
+Sep 19, 2025 at 7:31 AM
+
+ClockOut-
+employee:
+Caleb Bryant
+Carlos Gaspar
+Seth James
+Antonio Jimenez
+location:
+844 MS-32
+Houlka MS 38850
+United States
+date:
+Sep 19, 2025 at 1:47 PM
+
+ClockIn-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+592 Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 19, 2025 at 7:45 AM
+
+ClockOut-
+employee:
+JUAN PEREIRA CREW-
+Juan Pereira
+Ramon Castillo
+Andrés Falcón
+Luis Castillo
+Juan Andrés Hernández
+Callie Peters
+location:
+204 Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 19, 2025 at 12:29 PM
+
+ClockIn-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+31 V S Shelton Dr
+Hattiesburg MS 39401
+Estados Unidos
+date:
+sept 19, 2025, 8:26 a.m.
+
+ClockOut-
+employee:
+René Rivas
+Jorge Rodas
+Jorge Mateos
+Daniel Velez
+Joseph Mcswain
+Julio Funes
+location:
+1591 Carretera 11
+Petal MS 39465
+Estados Unidos
+date:
+sept 19, 2025, 3:25 p.m.
+
+ClockIn-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+Cristian Perez
+location:
+101 Robin Hood Ln
+New Houlka MS 38850
+Estados Unidos
+date:
+sept 19, 2025, 7:17 a.m.
+
+ClockOut-
+employee:
+Oscar Hernandez
+Jeramy Smith
+Hector Hernandez
+Ignacio Antonio
+Jaime Garcia
+location:
+Carretera Estatal 9
+Big Creek MS 38914
+Estados Unidos
+date:
+sept 19, 2025, 1:29 p.m.
+
+ClockOut-
+employee:
+Cristian Perez
+location:
+Carretera Estatal 9
+Big Creek MS 38914
+Estados Unidos
+date:
+sept 19, 2025, 1:30 p.m.
+
+ClockIn-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+396 Palestine Rd
+Coldwater MS 38618
+United States
+date:
+Sep 19, 2025 at 8:36 AM
+
+ClockOut-
+employee:
+James Jarrell
+Austin Wheat
+Thomas King
+Seth Pope
+Kyzer Revette
+location:
+1087 US-49 S
+Seminary MS 39479
+United States
+date:
+Sep 19, 2025 at 4:24 PM
+
+ClockIn-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+1476–1496 County Road 413
+Houlka MS 38850
+Estados Unidos
+date:
+sept 19, 2025, 7:07 a.m.
+
+ClockOut-
+employee:
+Willy Galvez
+Ismael Bian Carrera
+Eliseo Galvez
+Cristian Flores Hernandez
+Reynaldo Martinez
+Yovanis Diaz
+location:
+I-20 W
+Meridian MS 39301
+Estados Unidos
+date:
+sept 19, 2025, 4:31 p.m.
+
+ClockIn-
+employee:
+Rodolfo Coronado
+Johnnie Roberts
+location:
+1591 Carretera 11
+Petal MS 39465
+Estados Unidos
+date:
+sept 19, 2025, 8:22 a.m.
+
+ClockOut-
+employee:
+Rodolfo Coronado
+Johnnie Roberts
+location:
+1591 Carretera 11
+Petal MS 39465
+Estados Unidos
+date:
+sept 19, 2025, 7:22 p.m.
