@@ -38,16 +38,16 @@
                 </thead>
                 <tbody>
                     {% for employee in payroll_data %}
-                        <tr>
-                            <td>
-                                <span class="employee-name">{{ employee.name }}</span><br>
-                                <span class="pay-rate">Rate: ${{ employee.pay_rate }}</span>
-                            </td>
-                            {% for i in range(7) %}
-                                <td>{{ employee.days[i] if employee.days[i] > 0 else '' }}</td>
-                            {% endfor %}
-                            <td>{{ employee.total }}</td>
-                        </tr>
+                    <tr>
+                        <td>
+                            <span class="employee-name">{{ employee.name }}</span><br>
+                            <span class="pay-rate">Rate: ${{ employee.pay_rate }}</span>
+                        </td>
+                        {% for i in range(7) %}
+                            <td>{{ employee.days[i] if employee.days[i] > 0 else '' }}</td>
+                        {% endfor %}
+                        <td>{{ employee.total }}</td>
+                    </tr>
                     {% endfor %}
                 </tbody>
             </table>

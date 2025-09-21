@@ -25,3 +25,13 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Application-specific ignores
+attendance.db
+attendance.db-journal
+
+# Temporary scripts
+add_roster_employees.py
+process_week37.py
+week37_data.txt
+

@@ -20,7 +20,8 @@ def init_db():
             id INTEGER PRIMARY KEY,
             name TEXT NOT NULL,
             is_manager BOOLEAN NOT NULL DEFAULT 0,
-            pay_rate REAL NOT NULL DEFAULT 0
+            pay_rate REAL NOT NULL DEFAULT 0,
+            crew TEXT
         )
     ''')
 
@@ -54,8 +55,15 @@ def init_db():
         cursor.executemany('INSERT INTO employees (id, name, is_manager, pay_rate) VALUES (:id, :name, :is_manager, :pay_rate)', initial_employees)
         cursor.executemany('INSERT INTO clocking_records (employee_id, clock_in, clock_out, work_day) VALUES (:employee_id, :clock_in, :clock_out, :work_day)', initial_clocking_records)
 
+    # --- Check for 'crew' column and add if it doesn't exist ---
+    cursor.execute("PRAGMA table_info(employees)")
+    columns = [column[1] for column in cursor.fetchall()]
+    if 'crew' not in columns:
+        cursor.execute("ALTER TABLE employees ADD COLUMN crew TEXT")
+
     conn.commit()
     conn.close()
+
 
 # --- Employee Functions ---
 
